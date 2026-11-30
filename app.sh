@@ -1,1 +1,1 @@
-echo "Hello 3iL"
+echo "Hello 3iL students"
